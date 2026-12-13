@@ -1,4 +1,4 @@
-Django==5.2.17
+Django==5.2.20
 djangorestframework==3.18.2
 argon2-cffi==25.1.0
 boto3==1.43.56
